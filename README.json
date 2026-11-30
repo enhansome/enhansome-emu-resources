@@ -703,7 +703,7 @@
                 "open_issues": 0,
                 "owner": "jsmolka",
                 "repo": "gba-tests",
-                "stars": 136,
+                "stars": 137,
                 "topics": [
                   "asm",
                   "gameboy-advance",
@@ -1098,7 +1098,7 @@
                 "open_issues": 8,
                 "owner": "amhndu",
                 "repo": "SimpleNES",
-                "stars": 5112,
+                "stars": 5113,
                 "topics": [
                   "c-plus-plus",
                   "emulator",
@@ -1406,11 +1406,11 @@
                 "id": 161444705,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-29T10:59:46Z",
-                "open_issues": 92,
+                "last_commit": "2026-11-30T11:06:39Z",
+                "open_issues": 90,
                 "owner": "pcsx-redux",
                 "repo": "pcsx-redux",
-                "stars": 1050,
+                "stars": 1051,
                 "topics": [
                   "playstation-emulator"
                 ]
@@ -1520,7 +1520,7 @@
                 "id": 161513926,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-25T04:43:09Z",
+                "last_commit": "2026-11-30T05:41:27Z",
                 "open_issues": 1,
                 "owner": "nicolasnoble",
                 "repo": "pcsx-redux",
@@ -1776,7 +1776,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T11:03:46.389Z",
+    "last_updated": "2026-11-30T12:25:21.145Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of emulator development resources",
@@ -1788,7 +1788,7 @@
       "open_issues": 0,
       "owner": "marethyu",
       "repo": "awesome-emu-resources",
-      "stars": 163,
+      "stars": 164,
       "topics": [
         "awesome",
         "awesome-list",
