@@ -315,7 +315,7 @@
                 "open_issues": 11,
                 "owner": "gbdev",
                 "repo": "awesome-gbdev",
-                "stars": 4559,
+                "stars": 4558,
                 "topics": [
                   "assembler",
                   "awesome",
@@ -1098,7 +1098,7 @@
                 "open_issues": 8,
                 "owner": "amhndu",
                 "repo": "SimpleNES",
-                "stars": 5113,
+                "stars": 5111,
                 "topics": [
                   "c-plus-plus",
                   "emulator",
@@ -1145,7 +1145,7 @@
                 "open_issues": 7,
                 "owner": "AndreaOrru",
                 "repo": "LaiNES",
-                "stars": 1517,
+                "stars": 1516,
                 "topics": [
                   "emulator",
                   "emulators",
@@ -1406,11 +1406,11 @@
                 "id": 161444705,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-12-01T19:41:46Z",
+                "last_commit": "2026-12-03T01:01:56Z",
                 "open_issues": 86,
                 "owner": "pcsx-redux",
                 "repo": "pcsx-redux",
-                "stars": 1051,
+                "stars": 1053,
                 "topics": [
                   "playstation-emulator"
                 ]
@@ -1520,7 +1520,7 @@
                 "id": 161513926,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-12-01T05:51:52Z",
+                "last_commit": "2026-12-02T04:39:27Z",
                 "open_issues": 1,
                 "owner": "nicolasnoble",
                 "repo": "pcsx-redux",
@@ -1552,7 +1552,7 @@
                 "open_issues": 48,
                 "owner": "m35",
                 "repo": "jpsxdec",
-                "stars": 616,
+                "stars": 617,
                 "topics": [
                   "audio",
                   "converter",
@@ -1776,7 +1776,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:58:19.851Z",
+    "last_updated": "2026-12-03T01:07:43.554Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of emulator development resources",
